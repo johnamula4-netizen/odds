@@ -1,0 +1,3327 @@
+{
+  "date": "2026-11-29",
+  "latest_fetched_at": "2026-11-29T09:24:12",
+  "races": [
+    {
+      "race_id": 547,
+      "kaisai_name": "5回東京8日",
+      "kaisai_cname": "pw15orl00052026050820261129/07",
+      "race_num": 1,
+      "race_name": "2歳未勝利（混合）［指定］",
+      "post_time": "9時31分",
+      "tansho": {
+        "times": [
+          "2026-11-29T09:24:12"
+        ],
+        "horses": [
+          {
+            "horse_num": "1",
+            "horse_name": "ロジグローリー",
+            "odds": [
+              "75.2"
+            ]
+          },
+          {
+            "horse_num": "10",
+            "horse_name": "ディーヴァレギオン",
+            "odds": [
+              "19.3"
+            ]
+          },
+          {
+            "horse_num": "11",
+            "horse_name": "ゴーストミステリー",
+            "odds": [
+              "16.2"
+            ]
+          },
+          {
+            "horse_num": "12",
+            "horse_name": "セイウンウェルス",
+            "odds": [
+              "34.5"
+            ]
+          },
+          {
+            "horse_num": "13",
+            "horse_name": "アイデアルカット",
+            "odds": [
+              "30.7"
+            ]
+          },
+          {
+            "horse_num": "14",
+            "horse_name": "デスタンドレ",
+            "odds": [
+              "133.5"
+            ]
+          },
+          {
+            "horse_num": "15",
+            "horse_name": "コペルニクス",
+            "odds": [
+              "17.1"
+            ]
+          },
+          {
+            "horse_num": "16",
+            "horse_name": "アイファーエリース",
+            "odds": [
+              "108.1"
+            ]
+          },
+          {
+            "horse_num": "2",
+            "horse_name": "フェスティヴガッツ",
+            "odds": [
+              "15.9"
+            ]
+          },
+          {
+            "horse_num": "3",
+            "horse_name": "ヤマニンスペッキオ",
+            "odds": [
+              "64.2"
+            ]
+          },
+          {
+            "horse_num": "4",
+            "horse_name": "グラスリズム",
+            "odds": [
+              "156.1"
+            ]
+          },
+          {
+            "horse_num": "5",
+            "horse_name": "シュートザワークス",
+            "odds": [
+              "4.7"
+            ]
+          },
+          {
+            "horse_num": "6",
+            "horse_name": "アイアンマン",
+            "odds": [
+              "166.9"
+            ]
+          },
+          {
+            "horse_num": "7",
+            "horse_name": "イチザサンダー",
+            "odds": [
+              "303.5"
+            ]
+          },
+          {
+            "horse_num": "8",
+            "horse_name": "ダノンアイコニック",
+            "odds": [
+              "1.4"
+            ]
+          },
+          {
+            "horse_num": "9",
+            "horse_name": "フクノブロッサム",
+            "odds": [
+              "170.1"
+            ]
+          }
+        ]
+      },
+      "fukusho": {
+        "times": [],
+        "horses": []
+      },
+      "wakuren": {
+        "times": [],
+        "combos": []
+      },
+      "umaren": {
+        "times": [],
+        "combos": []
+      },
+      "wide": {
+        "times": [],
+        "combos": []
+      },
+      "umatan": {
+        "times": [],
+        "combos": []
+      },
+      "sanrenpuku": {
+        "times": [],
+        "combos": []
+      },
+      "sanrentan": {
+        "times": [],
+        "combos": []
+      }
+    },
+    {
+      "race_id": 559,
+      "kaisai_name": "5回京都8日",
+      "kaisai_cname": "pw15orl00082026050820261129/E5",
+      "race_num": 1,
+      "race_name": "2歳未勝利[指定]",
+      "post_time": "9時40分",
+      "tansho": {
+        "times": [
+          "2026-11-29T09:24:12"
+        ],
+        "horses": [
+          {
+            "horse_num": "1",
+            "horse_name": "ヴィクトマインド",
+            "odds": [
+              "6.6"
+            ]
+          },
+          {
+            "horse_num": "10",
+            "horse_name": "ディヴィニダッド",
+            "odds": [
+              "66.2"
+            ]
+          },
+          {
+            "horse_num": "11",
+            "horse_name": "スマートプルーフ",
+            "odds": [
+              "78.0"
+            ]
+          },
+          {
+            "horse_num": "12",
+            "horse_name": "バトルナイト",
+            "odds": [
+              "11.0"
+            ]
+          },
+          {
+            "horse_num": "2",
+            "horse_name": "アルギエバ",
+            "odds": [
+              "42.9"
+            ]
+          },
+          {
+            "horse_num": "3",
+            "horse_name": "リアルメッセージ",
+            "odds": [
+              "16.4"
+            ]
+          },
+          {
+            "horse_num": "4",
+            "horse_name": "エコロルーク",
+            "odds": [
+              "24.7"
+            ]
+          },
+          {
+            "horse_num": "5",
+            "horse_name": "ギニー",
+            "odds": [
+              "41.5"
+            ]
+          },
+          {
+            "horse_num": "6",
+            "horse_name": "ハレムスビ",
+            "odds": [
+              "3.8"
+            ]
+          },
+          {
+            "horse_num": "7",
+            "horse_name": "サンフォルティス",
+            "odds": [
+              "186.2"
+            ]
+          },
+          {
+            "horse_num": "8",
+            "horse_name": "ハイウェイワン",
+            "odds": [
+              "1.9"
+            ]
+          },
+          {
+            "horse_num": "9",
+            "horse_name": "フェイマスウルフ",
+            "odds": [
+              "20.2"
+            ]
+          }
+        ]
+      },
+      "fukusho": {
+        "times": [],
+        "horses": []
+      },
+      "wakuren": {
+        "times": [],
+        "combos": []
+      },
+      "umaren": {
+        "times": [],
+        "combos": []
+      },
+      "wide": {
+        "times": [],
+        "combos": []
+      },
+      "umatan": {
+        "times": [],
+        "combos": []
+      },
+      "sanrenpuku": {
+        "times": [],
+        "combos": []
+      },
+      "sanrentan": {
+        "times": [],
+        "combos": []
+      }
+    },
+    {
+      "race_id": 548,
+      "kaisai_name": "5回東京8日",
+      "kaisai_cname": "pw15orl00052026050820261129/07",
+      "race_num": 2,
+      "race_name": "2歳未勝利[指定]",
+      "post_time": "9時55分",
+      "tansho": {
+        "times": [
+          "2026-11-29T09:24:12"
+        ],
+        "horses": [
+          {
+            "horse_num": "1",
+            "horse_name": "ブラスオルケスター",
+            "odds": [
+              "3.9"
+            ]
+          },
+          {
+            "horse_num": "10",
+            "horse_name": "クレイン",
+            "odds": [
+              "97.7"
+            ]
+          },
+          {
+            "horse_num": "11",
+            "horse_name": "リリーリリー",
+            "odds": [
+              "43.4"
+            ]
+          },
+          {
+            "horse_num": "12",
+            "horse_name": "パウンドザロック",
+            "odds": [
+              "36.6"
+            ]
+          },
+          {
+            "horse_num": "13",
+            "horse_name": "コスモトップ",
+            "odds": [
+              "9.1"
+            ]
+          },
+          {
+            "horse_num": "14",
+            "horse_name": "クリガーレ",
+            "odds": [
+              "14.9"
+            ]
+          },
+          {
+            "horse_num": "15",
+            "horse_name": "チリチョウズ",
+            "odds": [
+              "241.9"
+            ]
+          },
+          {
+            "horse_num": "2",
+            "horse_name": "マルターズゴラッソ",
+            "odds": [
+              "16.8"
+            ]
+          },
+          {
+            "horse_num": "3",
+            "horse_name": "ラフエルガ",
+            "odds": [
+              "13.5"
+            ]
+          },
+          {
+            "horse_num": "4",
+            "horse_name": "ペイヴザウェイ",
+            "odds": [
+              "37.9"
+            ]
+          },
+          {
+            "horse_num": "5",
+            "horse_name": "ジーティーストーム",
+            "odds": [
+              "120.0"
+            ]
+          },
+          {
+            "horse_num": "6",
+            "horse_name": "アルモワール",
+            "odds": [
+              "5.0"
+            ]
+          },
+          {
+            "horse_num": "7",
+            "horse_name": "コスモシグナス",
+            "odds": [
+              "34.3"
+            ]
+          },
+          {
+            "horse_num": "8",
+            "horse_name": "シネファイル",
+            "odds": [
+              "2.7"
+            ]
+          },
+          {
+            "horse_num": "9",
+            "horse_name": "ベニウタゲ",
+            "odds": [
+              "177.2"
+            ]
+          }
+        ]
+      },
+      "fukusho": {
+        "times": [],
+        "horses": []
+      },
+      "wakuren": {
+        "times": [],
+        "combos": []
+      },
+      "umaren": {
+        "times": [],
+        "combos": []
+      },
+      "wide": {
+        "times": [],
+        "combos": []
+      },
+      "umatan": {
+        "times": [],
+        "combos": []
+      },
+      "sanrenpuku": {
+        "times": [],
+        "combos": []
+      },
+      "sanrentan": {
+        "times": [],
+        "combos": []
+      }
+    },
+    {
+      "race_id": 560,
+      "kaisai_name": "5回京都8日",
+      "kaisai_cname": "pw15orl00082026050820261129/E5",
+      "race_num": 2,
+      "race_name": "2歳未勝利（混合）［指定］",
+      "post_time": "10時10分",
+      "tansho": {
+        "times": [
+          "2026-11-29T09:24:12"
+        ],
+        "horses": [
+          {
+            "horse_num": "1",
+            "horse_name": "エスヴェドラ",
+            "odds": [
+              "22.1"
+            ]
+          },
+          {
+            "horse_num": "10",
+            "horse_name": "オミゴト",
+            "odds": [
+              "20.5"
+            ]
+          },
+          {
+            "horse_num": "2",
+            "horse_name": "サウンドファイト",
+            "odds": [
+              "2.4"
+            ]
+          },
+          {
+            "horse_num": "3",
+            "horse_name": "マイフレダ",
+            "odds": [
+              "147.5"
+            ]
+          },
+          {
+            "horse_num": "4",
+            "horse_name": "エイシンジュゲム",
+            "odds": [
+              "2.8"
+            ]
+          },
+          {
+            "horse_num": "5",
+            "horse_name": "ナムラサフラン",
+            "odds": [
+              "35.4"
+            ]
+          },
+          {
+            "horse_num": "6",
+            "horse_name": "ケーリュケイオン",
+            "odds": [
+              "7.4"
+            ]
+          },
+          {
+            "horse_num": "7",
+            "horse_name": "アルファマロン",
+            "odds": [
+              "61.6"
+            ]
+          },
+          {
+            "horse_num": "8",
+            "horse_name": "アルフレッド",
+            "odds": [
+              "21.3"
+            ]
+          },
+          {
+            "horse_num": "9",
+            "horse_name": "ガランテリア",
+            "odds": [
+              "6.0"
+            ]
+          }
+        ]
+      },
+      "fukusho": {
+        "times": [],
+        "horses": []
+      },
+      "wakuren": {
+        "times": [],
+        "combos": []
+      },
+      "umaren": {
+        "times": [],
+        "combos": []
+      },
+      "wide": {
+        "times": [],
+        "combos": []
+      },
+      "umatan": {
+        "times": [],
+        "combos": []
+      },
+      "sanrenpuku": {
+        "times": [],
+        "combos": []
+      },
+      "sanrentan": {
+        "times": [],
+        "combos": []
+      }
+    },
+    {
+      "race_id": 549,
+      "kaisai_name": "5回東京8日",
+      "kaisai_cname": "pw15orl00052026050820261129/07",
+      "race_num": 3,
+      "race_name": "2歳未勝利[指定]",
+      "post_time": "10時25分",
+      "tansho": {
+        "times": [
+          "2026-11-29T09:24:12"
+        ],
+        "horses": [
+          {
+            "horse_num": "1",
+            "horse_name": "カヤドーシュバルツ",
+            "odds": [
+              "52.9"
+            ]
+          },
+          {
+            "horse_num": "10",
+            "horse_name": "ソポティット",
+            "odds": [
+              "96.2"
+            ]
+          },
+          {
+            "horse_num": "11",
+            "horse_name": "クラウンサンダー",
+            "odds": [
+              "130.1"
+            ]
+          },
+          {
+            "horse_num": "12",
+            "horse_name": "エコロガルディア",
+            "odds": [
+              "12.1"
+            ]
+          },
+          {
+            "horse_num": "13",
+            "horse_name": "インディジャズ",
+            "odds": [
+              "7.9"
+            ]
+          },
+          {
+            "horse_num": "2",
+            "horse_name": "イデアモッコス",
+            "odds": [
+              "127.5"
+            ]
+          },
+          {
+            "horse_num": "3",
+            "horse_name": "ナムラアラバイ",
+            "odds": [
+              "8.3"
+            ]
+          },
+          {
+            "horse_num": "4",
+            "horse_name": "ネバースリープ",
+            "odds": [
+              "7.7"
+            ]
+          },
+          {
+            "horse_num": "5",
+            "horse_name": "ディスペアーホープ",
+            "odds": [
+              "15.9"
+            ]
+          },
+          {
+            "horse_num": "6",
+            "horse_name": "トラストユウゼン",
+            "odds": [
+              "49.6"
+            ]
+          },
+          {
+            "horse_num": "7",
+            "horse_name": "ドッグズノーズ",
+            "odds": [
+              "47.1"
+            ]
+          },
+          {
+            "horse_num": "8",
+            "horse_name": "コナパームス",
+            "odds": [
+              "1.6"
+            ]
+          },
+          {
+            "horse_num": "9",
+            "horse_name": "セイリュウ",
+            "odds": [
+              "25.9"
+            ]
+          }
+        ]
+      },
+      "fukusho": {
+        "times": [],
+        "horses": []
+      },
+      "wakuren": {
+        "times": [],
+        "combos": []
+      },
+      "umaren": {
+        "times": [],
+        "combos": []
+      },
+      "wide": {
+        "times": [],
+        "combos": []
+      },
+      "umatan": {
+        "times": [],
+        "combos": []
+      },
+      "sanrenpuku": {
+        "times": [],
+        "combos": []
+      },
+      "sanrentan": {
+        "times": [],
+        "combos": []
+      }
+    },
+    {
+      "race_id": 561,
+      "kaisai_name": "5回京都8日",
+      "kaisai_cname": "pw15orl00082026050820261129/E5",
+      "race_num": 3,
+      "race_name": "メイクデビュー京都 2歳新馬（混合）［指定］",
+      "post_time": "10時40分",
+      "tansho": {
+        "times": [
+          "2026-11-29T09:24:12"
+        ],
+        "horses": [
+          {
+            "horse_num": "1",
+            "horse_name": "ヴィシュヌ",
+            "odds": [
+              "24.7"
+            ]
+          },
+          {
+            "horse_num": "10",
+            "horse_name": "オタヴァ",
+            "odds": [
+              "2.6"
+            ]
+          },
+          {
+            "horse_num": "11",
+            "horse_name": "メイショウオニクス",
+            "odds": [
+              "15.4"
+            ]
+          },
+          {
+            "horse_num": "12",
+            "horse_name": "アビシニアン",
+            "odds": [
+              "17.2"
+            ]
+          },
+          {
+            "horse_num": "13",
+            "horse_name": "ナムラルピナス",
+            "odds": [
+              "15.7"
+            ]
+          },
+          {
+            "horse_num": "2",
+            "horse_name": "ウインガウェイン",
+            "odds": [
+              "11.2"
+            ]
+          },
+          {
+            "horse_num": "3",
+            "horse_name": "メイショウカサミラ",
+            "odds": [
+              "8.2"
+            ]
+          },
+          {
+            "horse_num": "4",
+            "horse_name": "スチールラン",
+            "odds": [
+              "12.0"
+            ]
+          },
+          {
+            "horse_num": "5",
+            "horse_name": "クラナカン",
+            "odds": [
+              "70.7"
+            ]
+          },
+          {
+            "horse_num": "6",
+            "horse_name": "イロアセヌ",
+            "odds": [
+              "6.3"
+            ]
+          },
+          {
+            "horse_num": "7",
+            "horse_name": "ソヴァジーヌ",
+            "odds": [
+              "9.2"
+            ]
+          },
+          {
+            "horse_num": "8",
+            "horse_name": "スーサンウィナー",
+            "odds": [
+              "64.3"
+            ]
+          },
+          {
+            "horse_num": "9",
+            "horse_name": "フルスタック",
+            "odds": [
+              "17.6"
+            ]
+          }
+        ]
+      },
+      "fukusho": {
+        "times": [],
+        "horses": []
+      },
+      "wakuren": {
+        "times": [],
+        "combos": []
+      },
+      "umaren": {
+        "times": [],
+        "combos": []
+      },
+      "wide": {
+        "times": [],
+        "combos": []
+      },
+      "umatan": {
+        "times": [],
+        "combos": []
+      },
+      "sanrenpuku": {
+        "times": [],
+        "combos": []
+      },
+      "sanrentan": {
+        "times": [],
+        "combos": []
+      }
+    },
+    {
+      "race_id": 550,
+      "kaisai_name": "5回東京8日",
+      "kaisai_cname": "pw15orl00052026050820261129/07",
+      "race_num": 4,
+      "race_name": "2歳未勝利（混合）［指定］",
+      "post_time": "10時55分",
+      "tansho": {
+        "times": [
+          "2026-11-29T09:24:12"
+        ],
+        "horses": [
+          {
+            "horse_num": "1",
+            "horse_name": "ビップラージャ",
+            "odds": [
+              "21.8"
+            ]
+          },
+          {
+            "horse_num": "10",
+            "horse_name": "トーセンシントラ",
+            "odds": [
+              "114.8"
+            ]
+          },
+          {
+            "horse_num": "11",
+            "horse_name": "エーアイクワイ",
+            "odds": [
+              "25.7"
+            ]
+          },
+          {
+            "horse_num": "12",
+            "horse_name": "バクソウシャチョウ",
+            "odds": [
+              "13.1"
+            ]
+          },
+          {
+            "horse_num": "13",
+            "horse_name": "ノルトハウゼン",
+            "odds": [
+              "12.0"
+            ]
+          },
+          {
+            "horse_num": "14",
+            "horse_name": "ヴァルフォース",
+            "odds": [
+              "7.7"
+            ]
+          },
+          {
+            "horse_num": "15",
+            "horse_name": "トムキャット",
+            "odds": [
+              "178.4"
+            ]
+          },
+          {
+            "horse_num": "16",
+            "horse_name": "スウィートルミナス",
+            "odds": [
+              "31.4"
+            ]
+          },
+          {
+            "horse_num": "17",
+            "horse_name": "レミニシング",
+            "odds": [
+              "269.0"
+            ]
+          },
+          {
+            "horse_num": "18",
+            "horse_name": "ピニドローマ",
+            "odds": [
+              "22.2"
+            ]
+          },
+          {
+            "horse_num": "2",
+            "horse_name": "ダブルスプリング",
+            "odds": [
+              "11.1"
+            ]
+          },
+          {
+            "horse_num": "3",
+            "horse_name": "ユリア",
+            "odds": [
+              "7.6"
+            ]
+          },
+          {
+            "horse_num": "4",
+            "horse_name": "ピリナカピリナ",
+            "odds": [
+              "132.0"
+            ]
+          },
+          {
+            "horse_num": "5",
+            "horse_name": "キタノレイナ",
+            "odds": [
+              "225.3"
+            ]
+          },
+          {
+            "horse_num": "6",
+            "horse_name": "ダンシングアワー",
+            "odds": [
+              "6.2"
+            ]
+          },
+          {
+            "horse_num": "7",
+            "horse_name": "フェロックス",
+            "odds": [
+              "7.8"
+            ]
+          },
+          {
+            "horse_num": "8",
+            "horse_name": "シエルフルール",
+            "odds": [
+              "20.3"
+            ]
+          },
+          {
+            "horse_num": "9",
+            "horse_name": "インワンズブラッド",
+            "odds": [
+              "4.6"
+            ]
+          }
+        ]
+      },
+      "fukusho": {
+        "times": [],
+        "horses": []
+      },
+      "wakuren": {
+        "times": [],
+        "combos": []
+      },
+      "umaren": {
+        "times": [],
+        "combos": []
+      },
+      "wide": {
+        "times": [],
+        "combos": []
+      },
+      "umatan": {
+        "times": [],
+        "combos": []
+      },
+      "sanrenpuku": {
+        "times": [],
+        "combos": []
+      },
+      "sanrentan": {
+        "times": [],
+        "combos": []
+      }
+    },
+    {
+      "race_id": 562,
+      "kaisai_name": "5回京都8日",
+      "kaisai_cname": "pw15orl00082026050820261129/E5",
+      "race_num": 4,
+      "race_name": "3歳以上1勝クラス（混合）［指定］",
+      "post_time": "11時10分",
+      "tansho": {
+        "times": [
+          "2026-11-29T09:24:12"
+        ],
+        "horses": [
+          {
+            "horse_num": "1",
+            "horse_name": "サトノリシャール",
+            "odds": [
+              "7.5"
+            ]
+          },
+          {
+            "horse_num": "10",
+            "horse_name": "デリュージョン",
+            "odds": [
+              "70.0"
+            ]
+          },
+          {
+            "horse_num": "11",
+            "horse_name": "バトルアックス",
+            "odds": [
+              "5.4"
+            ]
+          },
+          {
+            "horse_num": "12",
+            "horse_name": "サントルドパリ",
+            "odds": [
+              "9.0"
+            ]
+          },
+          {
+            "horse_num": "13",
+            "horse_name": "バンダムソレール",
+            "odds": [
+              "133.3"
+            ]
+          },
+          {
+            "horse_num": "14",
+            "horse_name": "ワンダーイロネ",
+            "odds": [
+              "7.1"
+            ]
+          },
+          {
+            "horse_num": "2",
+            "horse_name": "ルーポ",
+            "odds": [
+              "56.4"
+            ]
+          },
+          {
+            "horse_num": "3",
+            "horse_name": "レーヴドアンジュ",
+            "odds": [
+              "102.8"
+            ]
+          },
+          {
+            "horse_num": "4",
+            "horse_name": "フレイムスター",
+            "odds": [
+              "37.3"
+            ]
+          },
+          {
+            "horse_num": "5",
+            "horse_name": "テーオーカイザー",
+            "odds": [
+              "2.9"
+            ]
+          },
+          {
+            "horse_num": "6",
+            "horse_name": "エンダードラゴン",
+            "odds": [
+              "11.6"
+            ]
+          },
+          {
+            "horse_num": "7",
+            "horse_name": "エブリデイ",
+            "odds": [
+              "10.0"
+            ]
+          },
+          {
+            "horse_num": "8",
+            "horse_name": "イッタレイッタレ",
+            "odds": [
+              "37.7"
+            ]
+          },
+          {
+            "horse_num": "9",
+            "horse_name": "ホウオウバローロ",
+            "odds": [
+              "16.0"
+            ]
+          }
+        ]
+      },
+      "fukusho": {
+        "times": [],
+        "horses": []
+      },
+      "wakuren": {
+        "times": [],
+        "combos": []
+      },
+      "umaren": {
+        "times": [],
+        "combos": []
+      },
+      "wide": {
+        "times": [],
+        "combos": []
+      },
+      "umatan": {
+        "times": [],
+        "combos": []
+      },
+      "sanrenpuku": {
+        "times": [],
+        "combos": []
+      },
+      "sanrentan": {
+        "times": [],
+        "combos": []
+      }
+    },
+    {
+      "race_id": 551,
+      "kaisai_name": "5回東京8日",
+      "kaisai_cname": "pw15orl00052026050820261129/07",
+      "race_num": 5,
+      "race_name": "メイクデビュー東京 2歳新馬（混合）［指定］",
+      "post_time": "11時25分",
+      "tansho": {
+        "times": [
+          "2026-11-29T09:24:12"
+        ],
+        "horses": [
+          {
+            "horse_num": "1",
+            "horse_name": "エフカイビーチ",
+            "odds": [
+              "10.1"
+            ]
+          },
+          {
+            "horse_num": "10",
+            "horse_name": "ミスターケイ",
+            "odds": [
+              "19.1"
+            ]
+          },
+          {
+            "horse_num": "11",
+            "horse_name": "ジョンディミーレ",
+            "odds": [
+              "9.4"
+            ]
+          },
+          {
+            "horse_num": "2",
+            "horse_name": "キタノヴォイス",
+            "odds": [
+              "32.2"
+            ]
+          },
+          {
+            "horse_num": "3",
+            "horse_name": "バウンシースキップ",
+            "odds": [
+              "17.4"
+            ]
+          },
+          {
+            "horse_num": "4",
+            "horse_name": "ニシノサキガケ",
+            "odds": [
+              "8.2"
+            ]
+          },
+          {
+            "horse_num": "5",
+            "horse_name": "タイセイルーセント",
+            "odds": [
+              "5.6"
+            ]
+          },
+          {
+            "horse_num": "6",
+            "horse_name": "ダーラヘスト",
+            "odds": [
+              "35.1"
+            ]
+          },
+          {
+            "horse_num": "7",
+            "horse_name": "ウィアレギア",
+            "odds": [
+              "18.5"
+            ]
+          },
+          {
+            "horse_num": "8",
+            "horse_name": "クラウドレススカイ",
+            "odds": [
+              "3.4"
+            ]
+          },
+          {
+            "horse_num": "9",
+            "horse_name": "オプレンシア",
+            "odds": [
+              "4.2"
+            ]
+          }
+        ]
+      },
+      "fukusho": {
+        "times": [],
+        "horses": []
+      },
+      "wakuren": {
+        "times": [],
+        "combos": []
+      },
+      "umaren": {
+        "times": [],
+        "combos": []
+      },
+      "wide": {
+        "times": [],
+        "combos": []
+      },
+      "umatan": {
+        "times": [],
+        "combos": []
+      },
+      "sanrenpuku": {
+        "times": [],
+        "combos": []
+      },
+      "sanrentan": {
+        "times": [],
+        "combos": []
+      }
+    },
+    {
+      "race_id": 563,
+      "kaisai_name": "5回京都8日",
+      "kaisai_cname": "pw15orl00082026050820261129/E5",
+      "race_num": 5,
+      "race_name": "障害3歳以上未勝利",
+      "post_time": "11時40分",
+      "tansho": {
+        "times": [
+          "2026-11-29T09:24:12"
+        ],
+        "horses": [
+          {
+            "horse_num": "1",
+            "horse_name": "スノーリン",
+            "odds": [
+              "27.1"
+            ]
+          },
+          {
+            "horse_num": "2",
+            "horse_name": "サトノドルチェ",
+            "odds": [
+              "4.2"
+            ]
+          },
+          {
+            "horse_num": "3",
+            "horse_name": "コスモマルーン",
+            "odds": [
+              "24.0"
+            ]
+          },
+          {
+            "horse_num": "4",
+            "horse_name": "アレナリア",
+            "odds": [
+              "6.8"
+            ]
+          },
+          {
+            "horse_num": "5",
+            "horse_name": "ヤコブセン",
+            "odds": [
+              "5.9"
+            ]
+          },
+          {
+            "horse_num": "6",
+            "horse_name": "ノーブルスカイ",
+            "odds": [
+              "2.6"
+            ]
+          },
+          {
+            "horse_num": "7",
+            "horse_name": "マイネルニコラス",
+            "odds": [
+              "13.9"
+            ]
+          },
+          {
+            "horse_num": "8",
+            "horse_name": "ビップジーニー",
+            "odds": [
+              "7.5"
+            ]
+          },
+          {
+            "horse_num": "9",
+            "horse_name": "ダブルジャッジ",
+            "odds": [
+              "22.6"
+            ]
+          }
+        ]
+      },
+      "fukusho": {
+        "times": [],
+        "horses": []
+      },
+      "wakuren": {
+        "times": [],
+        "combos": []
+      },
+      "umaren": {
+        "times": [],
+        "combos": []
+      },
+      "wide": {
+        "times": [],
+        "combos": []
+      },
+      "umatan": {
+        "times": [],
+        "combos": []
+      },
+      "sanrenpuku": {
+        "times": [],
+        "combos": []
+      },
+      "sanrentan": {
+        "times": [],
+        "combos": []
+      }
+    },
+    {
+      "race_id": 552,
+      "kaisai_name": "5回東京8日",
+      "kaisai_cname": "pw15orl00052026050820261129/07",
+      "race_num": 6,
+      "race_name": "メイクデビュー東京 2歳新馬[指定]",
+      "post_time": "12時15分",
+      "tansho": {
+        "times": [
+          "2026-11-29T09:24:12"
+        ],
+        "horses": [
+          {
+            "horse_num": "1",
+            "horse_name": "ローズエクエス",
+            "odds": [
+              "17.9"
+            ]
+          },
+          {
+            "horse_num": "10",
+            "horse_name": "ファインブレイヴ",
+            "odds": [
+              "71.4"
+            ]
+          },
+          {
+            "horse_num": "11",
+            "horse_name": "クドゥラカーミナ",
+            "odds": [
+              "38.0"
+            ]
+          },
+          {
+            "horse_num": "2",
+            "horse_name": "ノードラマラマ",
+            "odds": [
+              "35.1"
+            ]
+          },
+          {
+            "horse_num": "3",
+            "horse_name": "レジューノワール",
+            "odds": [
+              "1.4"
+            ]
+          },
+          {
+            "horse_num": "4",
+            "horse_name": "ガガインフェルノ",
+            "odds": [
+              "7.2"
+            ]
+          },
+          {
+            "horse_num": "5",
+            "horse_name": "リアライズプリマ",
+            "odds": [
+              "11.4"
+            ]
+          },
+          {
+            "horse_num": "6",
+            "horse_name": "マーズウェーブ",
+            "odds": [
+              "7.0"
+            ]
+          },
+          {
+            "horse_num": "7",
+            "horse_name": "ヴェントディーオ",
+            "odds": [
+              "55.1"
+            ]
+          },
+          {
+            "horse_num": "8",
+            "horse_name": "サーモダイナミクス",
+            "odds": [
+              "48.6"
+            ]
+          },
+          {
+            "horse_num": "9",
+            "horse_name": "ラスリーズプレミア",
+            "odds": [
+              "46.1"
+            ]
+          }
+        ]
+      },
+      "fukusho": {
+        "times": [],
+        "horses": []
+      },
+      "wakuren": {
+        "times": [],
+        "combos": []
+      },
+      "umaren": {
+        "times": [],
+        "combos": []
+      },
+      "wide": {
+        "times": [],
+        "combos": []
+      },
+      "umatan": {
+        "times": [],
+        "combos": []
+      },
+      "sanrenpuku": {
+        "times": [],
+        "combos": []
+      },
+      "sanrentan": {
+        "times": [],
+        "combos": []
+      }
+    },
+    {
+      "race_id": 564,
+      "kaisai_name": "5回京都8日",
+      "kaisai_cname": "pw15orl00082026050820261129/E5",
+      "race_num": 6,
+      "race_name": "メイクデビュー京都 2歳新馬（混合）［指定］",
+      "post_time": "12時30分",
+      "tansho": {
+        "times": [
+          "2026-11-29T09:24:12"
+        ],
+        "horses": [
+          {
+            "horse_num": "1",
+            "horse_name": "ゼヴィウス",
+            "odds": [
+              "1.9"
+            ]
+          },
+          {
+            "horse_num": "10",
+            "horse_name": "リリークラウド",
+            "odds": [
+              "8.0"
+            ]
+          },
+          {
+            "horse_num": "11",
+            "horse_name": "アワードストーリー",
+            "odds": [
+              "19.0"
+            ]
+          },
+          {
+            "horse_num": "12",
+            "horse_name": "コパノプリンストン",
+            "odds": [
+              "75.6"
+            ]
+          },
+          {
+            "horse_num": "13",
+            "horse_name": "メネヴァード",
+            "odds": [
+              "31.2"
+            ]
+          },
+          {
+            "horse_num": "14",
+            "horse_name": "ジーティーチャーリ",
+            "odds": [
+              "100.9"
+            ]
+          },
+          {
+            "horse_num": "2",
+            "horse_name": "ミッキーリチャード",
+            "odds": [
+              "14.1"
+            ]
+          },
+          {
+            "horse_num": "3",
+            "horse_name": "ウィスパーノート",
+            "odds": [
+              "16.1"
+            ]
+          },
+          {
+            "horse_num": "4",
+            "horse_name": "ドゥーンオール",
+            "odds": [
+              "25.2"
+            ]
+          },
+          {
+            "horse_num": "5",
+            "horse_name": "ゾーン",
+            "odds": [
+              "46.6"
+            ]
+          },
+          {
+            "horse_num": "6",
+            "horse_name": "フレアクラウン",
+            "odds": [
+              "18.6"
+            ]
+          },
+          {
+            "horse_num": "7",
+            "horse_name": "ジュンスターダム",
+            "odds": [
+              "61.6"
+            ]
+          },
+          {
+            "horse_num": "8",
+            "horse_name": "ロードマイラヴァー",
+            "odds": [
+              "5.4"
+            ]
+          },
+          {
+            "horse_num": "9",
+            "horse_name": "ゴールドバトラー",
+            "odds": [
+              "14.7"
+            ]
+          }
+        ]
+      },
+      "fukusho": {
+        "times": [],
+        "horses": []
+      },
+      "wakuren": {
+        "times": [],
+        "combos": []
+      },
+      "umaren": {
+        "times": [],
+        "combos": []
+      },
+      "wide": {
+        "times": [],
+        "combos": []
+      },
+      "umatan": {
+        "times": [],
+        "combos": []
+      },
+      "sanrenpuku": {
+        "times": [],
+        "combos": []
+      },
+      "sanrentan": {
+        "times": [],
+        "combos": []
+      }
+    },
+    {
+      "race_id": 553,
+      "kaisai_name": "5回東京8日",
+      "kaisai_cname": "pw15orl00052026050820261129/07",
+      "race_num": 7,
+      "race_name": "3歳以上1勝クラス牝［指定］",
+      "post_time": "12時45分",
+      "tansho": {
+        "times": [
+          "2026-11-29T09:24:12"
+        ],
+        "horses": [
+          {
+            "horse_num": "1",
+            "horse_name": "ザローズハーツ",
+            "odds": [
+              "20.6"
+            ]
+          },
+          {
+            "horse_num": "10",
+            "horse_name": "タイセイフレッサ",
+            "odds": [
+              "2.7"
+            ]
+          },
+          {
+            "horse_num": "11",
+            "horse_name": "マーガレットクレア",
+            "odds": [
+              "4.2"
+            ]
+          },
+          {
+            "horse_num": "12",
+            "horse_name": "ゴールドドレッサ",
+            "odds": [
+              "43.3"
+            ]
+          },
+          {
+            "horse_num": "13",
+            "horse_name": "アリアス",
+            "odds": [
+              "54.9"
+            ]
+          },
+          {
+            "horse_num": "14",
+            "horse_name": "アシャカルッカ",
+            "odds": [
+              "71.0"
+            ]
+          },
+          {
+            "horse_num": "15",
+            "horse_name": "レヴェランジェ",
+            "odds": [
+              "11.4"
+            ]
+          },
+          {
+            "horse_num": "16",
+            "horse_name": "プレザントトーン",
+            "odds": [
+              "71.0"
+            ]
+          },
+          {
+            "horse_num": "2",
+            "horse_name": "オテンバプリンセス",
+            "odds": [
+              "5.2"
+            ]
+          },
+          {
+            "horse_num": "3",
+            "horse_name": "ヒサエノオモカゲ",
+            "odds": [
+              "28.7"
+            ]
+          },
+          {
+            "horse_num": "4",
+            "horse_name": "ペルヴォルム",
+            "odds": [
+              "220.3"
+            ]
+          },
+          {
+            "horse_num": "5",
+            "horse_name": "ヤスヒロゴーエン",
+            "odds": [
+              "34.9"
+            ]
+          },
+          {
+            "horse_num": "6",
+            "horse_name": "オーシャンステラ",
+            "odds": [
+              "20.2"
+            ]
+          },
+          {
+            "horse_num": "7",
+            "horse_name": "フローレスカラーズ",
+            "odds": [
+              "81.1"
+            ]
+          },
+          {
+            "horse_num": "8",
+            "horse_name": "エスシーレイジュ",
+            "odds": [
+              "34.1"
+            ]
+          },
+          {
+            "horse_num": "9",
+            "horse_name": "ルージュナリッシュ",
+            "odds": [
+              "9.6"
+            ]
+          }
+        ]
+      },
+      "fukusho": {
+        "times": [],
+        "horses": []
+      },
+      "wakuren": {
+        "times": [],
+        "combos": []
+      },
+      "umaren": {
+        "times": [],
+        "combos": []
+      },
+      "wide": {
+        "times": [],
+        "combos": []
+      },
+      "umatan": {
+        "times": [],
+        "combos": []
+      },
+      "sanrenpuku": {
+        "times": [],
+        "combos": []
+      },
+      "sanrentan": {
+        "times": [],
+        "combos": []
+      }
+    },
+    {
+      "race_id": 565,
+      "kaisai_name": "5回京都8日",
+      "kaisai_cname": "pw15orl00082026050820261129/E5",
+      "race_num": 7,
+      "race_name": "3歳以上1勝クラス[指定]",
+      "post_time": "13時01分",
+      "tansho": {
+        "times": [
+          "2026-11-29T09:24:12"
+        ],
+        "horses": [
+          {
+            "horse_num": "1",
+            "horse_name": "シーリュウシー",
+            "odds": [
+              "80.1"
+            ]
+          },
+          {
+            "horse_num": "10",
+            "horse_name": "エイシンティザー",
+            "odds": [
+              "6.3"
+            ]
+          },
+          {
+            "horse_num": "11",
+            "horse_name": "マーゴットバディ",
+            "odds": [
+              "3.6"
+            ]
+          },
+          {
+            "horse_num": "12",
+            "horse_name": "ワールドキッス",
+            "odds": [
+              "94.6"
+            ]
+          },
+          {
+            "horse_num": "13",
+            "horse_name": "ララディアーブル",
+            "odds": [
+              "14.1"
+            ]
+          },
+          {
+            "horse_num": "14",
+            "horse_name": "メイショウオグマ",
+            "odds": [
+              "22.1"
+            ]
+          },
+          {
+            "horse_num": "15",
+            "horse_name": "ラミエルノムスコ",
+            "odds": [
+              "32.6"
+            ]
+          },
+          {
+            "horse_num": "2",
+            "horse_name": "ピエナブラック",
+            "odds": [
+              "23.7"
+            ]
+          },
+          {
+            "horse_num": "3",
+            "horse_name": "アイランド",
+            "odds": [
+              "9.0"
+            ]
+          },
+          {
+            "horse_num": "4",
+            "horse_name": "アーディアイリ",
+            "odds": [
+              "48.5"
+            ]
+          },
+          {
+            "horse_num": "5",
+            "horse_name": "ビービーバザーク",
+            "odds": [
+              "7.7"
+            ]
+          },
+          {
+            "horse_num": "6",
+            "horse_name": "エチゴドラゴン",
+            "odds": [
+              "7.9"
+            ]
+          },
+          {
+            "horse_num": "7",
+            "horse_name": "ルシャリオ",
+            "odds": [
+              "30.6"
+            ]
+          },
+          {
+            "horse_num": "8",
+            "horse_name": "アラムシャピラス",
+            "odds": [
+              "9.1"
+            ]
+          },
+          {
+            "horse_num": "9",
+            "horse_name": "ポップアップ",
+            "odds": [
+              "13.0"
+            ]
+          }
+        ]
+      },
+      "fukusho": {
+        "times": [],
+        "horses": []
+      },
+      "wakuren": {
+        "times": [],
+        "combos": []
+      },
+      "umaren": {
+        "times": [],
+        "combos": []
+      },
+      "wide": {
+        "times": [],
+        "combos": []
+      },
+      "umatan": {
+        "times": [],
+        "combos": []
+      },
+      "sanrenpuku": {
+        "times": [],
+        "combos": []
+      },
+      "sanrentan": {
+        "times": [],
+        "combos": []
+      }
+    },
+    {
+      "race_id": 554,
+      "kaisai_name": "5回東京8日",
+      "kaisai_cname": "pw15orl00052026050820261129/07",
+      "race_num": 8,
+      "race_name": "オリエンタル賞 3歳以上2勝クラス（混合）［指定］",
+      "post_time": "13時15分",
+      "tansho": {
+        "times": [
+          "2026-11-29T09:24:12"
+        ],
+        "horses": [
+          {
+            "horse_num": "1",
+            "horse_name": "アナザーフェイス",
+            "odds": [
+              "6.2"
+            ]
+          },
+          {
+            "horse_num": "10",
+            "horse_name": "コンフォルツァ",
+            "odds": [
+              "7.1"
+            ]
+          },
+          {
+            "horse_num": "11",
+            "horse_name": "ラヴェニュー",
+            "odds": [
+              "3.0"
+            ]
+          },
+          {
+            "horse_num": "12",
+            "horse_name": "アッカン",
+            "odds": [
+              "20.8"
+            ]
+          },
+          {
+            "horse_num": "13",
+            "horse_name": "ビッグデイメイク",
+            "odds": [
+              "155.1"
+            ]
+          },
+          {
+            "horse_num": "2",
+            "horse_name": "カフェアローロ",
+            "odds": [
+              "100.9"
+            ]
+          },
+          {
+            "horse_num": "3",
+            "horse_name": "アローメタル",
+            "odds": [
+              "3.8"
+            ]
+          },
+          {
+            "horse_num": "4",
+            "horse_name": "コスモアチーブ",
+            "odds": [
+              "25.8"
+            ]
+          },
+          {
+            "horse_num": "5",
+            "horse_name": "マテンロウギフト",
+            "odds": [
+              "25.8"
+            ]
+          },
+          {
+            "horse_num": "6",
+            "horse_name": "ウインドラート",
+            "odds": [
+              "27.1"
+            ]
+          },
+          {
+            "horse_num": "7",
+            "horse_name": "ブラックハヤテ",
+            "odds": [
+              "24.6"
+            ]
+          },
+          {
+            "horse_num": "8",
+            "horse_name": "ストレートブラック",
+            "odds": [
+              "47.0"
+            ]
+          },
+          {
+            "horse_num": "9",
+            "horse_name": "サラコスティ",
+            "odds": [
+              "8.6"
+            ]
+          }
+        ]
+      },
+      "fukusho": {
+        "times": [],
+        "horses": []
+      },
+      "wakuren": {
+        "times": [],
+        "combos": []
+      },
+      "umaren": {
+        "times": [],
+        "combos": []
+      },
+      "wide": {
+        "times": [],
+        "combos": []
+      },
+      "umatan": {
+        "times": [],
+        "combos": []
+      },
+      "sanrenpuku": {
+        "times": [],
+        "combos": []
+      },
+      "sanrentan": {
+        "times": [],
+        "combos": []
+      }
+    },
+    {
+      "race_id": 566,
+      "kaisai_name": "5回京都8日",
+      "kaisai_cname": "pw15orl00082026050820261129/E5",
+      "race_num": 8,
+      "race_name": "3歳以上2勝クラス（混合）［指定］",
+      "post_time": "13時30分",
+      "tansho": {
+        "times": [
+          "2026-11-29T09:24:12"
+        ],
+        "horses": [
+          {
+            "horse_num": "1",
+            "horse_name": "プレスバーン",
+            "odds": [
+              "10.3"
+            ]
+          },
+          {
+            "horse_num": "10",
+            "horse_name": "ランツフート",
+            "odds": [
+              "60.1"
+            ]
+          },
+          {
+            "horse_num": "11",
+            "horse_name": "ショウナンハウル",
+            "odds": [
+              "79.4"
+            ]
+          },
+          {
+            "horse_num": "12",
+            "horse_name": "フウセン",
+            "odds": [
+              "2.7"
+            ]
+          },
+          {
+            "horse_num": "13",
+            "horse_name": "ニホンピロロジャー",
+            "odds": [
+              "13.9"
+            ]
+          },
+          {
+            "horse_num": "2",
+            "horse_name": "シホノペルフェット",
+            "odds": [
+              "19.9"
+            ]
+          },
+          {
+            "horse_num": "3",
+            "horse_name": "ハルフロンティア",
+            "odds": [
+              "22.3"
+            ]
+          },
+          {
+            "horse_num": "4",
+            "horse_name": "コリカンチャ",
+            "odds": [
+              "53.7"
+            ]
+          },
+          {
+            "horse_num": "5",
+            "horse_name": "ビップヴォルフ",
+            "odds": [
+              "21.9"
+            ]
+          },
+          {
+            "horse_num": "6",
+            "horse_name": "アオイタケル",
+            "odds": [
+              "16.6"
+            ]
+          },
+          {
+            "horse_num": "7",
+            "horse_name": "ブレナヴォン",
+            "odds": [
+              "4.8"
+            ]
+          },
+          {
+            "horse_num": "8",
+            "horse_name": "レッドヴァリアート",
+            "odds": [
+              "12.7"
+            ]
+          },
+          {
+            "horse_num": "9",
+            "horse_name": "サトノアグード",
+            "odds": [
+              "5.3"
+            ]
+          }
+        ]
+      },
+      "fukusho": {
+        "times": [],
+        "horses": []
+      },
+      "wakuren": {
+        "times": [],
+        "combos": []
+      },
+      "umaren": {
+        "times": [],
+        "combos": []
+      },
+      "wide": {
+        "times": [],
+        "combos": []
+      },
+      "umatan": {
+        "times": [],
+        "combos": []
+      },
+      "sanrenpuku": {
+        "times": [],
+        "combos": []
+      },
+      "sanrentan": {
+        "times": [],
+        "combos": []
+      }
+    },
+    {
+      "race_id": 555,
+      "kaisai_name": "5回東京8日",
+      "kaisai_cname": "pw15orl00052026050820261129/07",
+      "race_num": 9,
+      "race_name": "カトレアステークス 2歳オープン（国際）（特指）",
+      "post_time": "13時50分",
+      "tansho": {
+        "times": [
+          "2026-11-29T09:24:12"
+        ],
+        "horses": [
+          {
+            "horse_num": "1",
+            "horse_name": "アルティシモ",
+            "odds": [
+              "61.1"
+            ]
+          },
+          {
+            "horse_num": "10",
+            "horse_name": "パルパル",
+            "odds": [
+              "49.2"
+            ]
+          },
+          {
+            "horse_num": "11",
+            "horse_name": "サイモンレコルト",
+            "odds": [
+              "30.4"
+            ]
+          },
+          {
+            "horse_num": "12",
+            "horse_name": "グラスラリー",
+            "odds": [
+              "163.9"
+            ]
+          },
+          {
+            "horse_num": "13",
+            "horse_name": "エコロヴォルグ",
+            "odds": [
+              "34.3"
+            ]
+          },
+          {
+            "horse_num": "14",
+            "horse_name": "アンドレバローズ",
+            "odds": [
+              "30.4"
+            ]
+          },
+          {
+            "horse_num": "15",
+            "horse_name": "ヴェルヴィエ",
+            "odds": [
+              "28.1"
+            ]
+          },
+          {
+            "horse_num": "16",
+            "horse_name": "トスカ",
+            "odds": [
+              "104.3"
+            ]
+          },
+          {
+            "horse_num": "2",
+            "horse_name": "ノシェリー",
+            "odds": [
+              "8.4"
+            ]
+          },
+          {
+            "horse_num": "3",
+            "horse_name": "ロードアマデウス",
+            "odds": [
+              "16.3"
+            ]
+          },
+          {
+            "horse_num": "4",
+            "horse_name": "アメリカンフレンズ",
+            "odds": [
+              "48.4"
+            ]
+          },
+          {
+            "horse_num": "5",
+            "horse_name": "ミカミッチー",
+            "odds": [
+              "21.3"
+            ]
+          },
+          {
+            "horse_num": "6",
+            "horse_name": "サトノヘラクレス",
+            "odds": [
+              "6.4"
+            ]
+          },
+          {
+            "horse_num": "7",
+            "horse_name": "ニシノマサムネ",
+            "odds": [
+              "29.5"
+            ]
+          },
+          {
+            "horse_num": "8",
+            "horse_name": "ウィンターブリーズ",
+            "odds": [
+              "1.6"
+            ]
+          },
+          {
+            "horse_num": "9",
+            "horse_name": "レッドレヴェリー",
+            "odds": [
+              "38.2"
+            ]
+          }
+        ]
+      },
+      "fukusho": {
+        "times": [],
+        "horses": []
+      },
+      "wakuren": {
+        "times": [],
+        "combos": []
+      },
+      "umaren": {
+        "times": [],
+        "combos": []
+      },
+      "wide": {
+        "times": [],
+        "combos": []
+      },
+      "umatan": {
+        "times": [],
+        "combos": []
+      },
+      "sanrenpuku": {
+        "times": [],
+        "combos": []
+      },
+      "sanrentan": {
+        "times": [],
+        "combos": []
+      }
+    },
+    {
+      "race_id": 567,
+      "kaisai_name": "5回京都8日",
+      "kaisai_cname": "pw15orl00082026050820261129/E5",
+      "race_num": 9,
+      "race_name": "白菊賞 2歳1勝クラス（混合）牝（特指）",
+      "post_time": "14時05分",
+      "tansho": {
+        "times": [
+          "2026-11-29T09:24:12"
+        ],
+        "horses": [
+          {
+            "horse_num": "1",
+            "horse_name": "ティアラード",
+            "odds": [
+              "5.9"
+            ]
+          },
+          {
+            "horse_num": "2",
+            "horse_name": "タプティ",
+            "odds": [
+              "6.1"
+            ]
+          },
+          {
+            "horse_num": "3",
+            "horse_name": "マーゴットプレ",
+            "odds": [
+              "3.1"
+            ]
+          },
+          {
+            "horse_num": "4",
+            "horse_name": "ビンチャリ",
+            "odds": [
+              "4.4"
+            ]
+          },
+          {
+            "horse_num": "5",
+            "horse_name": "チカバリエンテ",
+            "odds": [
+              "12.7"
+            ]
+          },
+          {
+            "horse_num": "6",
+            "horse_name": "モンサンラパージュ",
+            "odds": [
+              "19.6"
+            ]
+          },
+          {
+            "horse_num": "7",
+            "horse_name": "メイプルルビー",
+            "odds": [
+              "27.9"
+            ]
+          },
+          {
+            "horse_num": "8",
+            "horse_name": "セーニョレガーレ",
+            "odds": [
+              "4.7"
+            ]
+          }
+        ]
+      },
+      "fukusho": {
+        "times": [],
+        "horses": []
+      },
+      "wakuren": {
+        "times": [],
+        "combos": []
+      },
+      "umaren": {
+        "times": [],
+        "combos": []
+      },
+      "wide": {
+        "times": [],
+        "combos": []
+      },
+      "umatan": {
+        "times": [],
+        "combos": []
+      },
+      "sanrenpuku": {
+        "times": [],
+        "combos": []
+      },
+      "sanrentan": {
+        "times": [],
+        "combos": []
+      }
+    },
+    {
+      "race_id": 556,
+      "kaisai_name": "5回東京8日",
+      "kaisai_cname": "pw15orl00052026050820261129/07",
+      "race_num": 10,
+      "race_name": "アプローズ賞 3歳以上2勝クラス（混合）［指定］",
+      "post_time": "14時25分",
+      "tansho": {
+        "times": [
+          "2026-11-29T09:24:12"
+        ],
+        "horses": [
+          {
+            "horse_num": "1",
+            "horse_name": "レッドアレグロ",
+            "odds": [
+              "14.6"
+            ]
+          },
+          {
+            "horse_num": "10",
+            "horse_name": "ベアアッコチャン",
+            "odds": [
+              "19.8"
+            ]
+          },
+          {
+            "horse_num": "11",
+            "horse_name": "エコロボルト",
+            "odds": [
+              "48.0"
+            ]
+          },
+          {
+            "horse_num": "12",
+            "horse_name": "ホウオウゴールド",
+            "odds": [
+              "64.8"
+            ]
+          },
+          {
+            "horse_num": "13",
+            "horse_name": "エムティエスターテ",
+            "odds": [
+              "33.6"
+            ]
+          },
+          {
+            "horse_num": "14",
+            "horse_name": "ヴリトラハン",
+            "odds": [
+              "14.9"
+            ]
+          },
+          {
+            "horse_num": "15",
+            "horse_name": "ゴーゴーパンチ",
+            "odds": [
+              "17.3"
+            ]
+          },
+          {
+            "horse_num": "16",
+            "horse_name": "アバレリュウ",
+            "odds": [
+              "42.8"
+            ]
+          },
+          {
+            "horse_num": "2",
+            "horse_name": "ダイシンリンク",
+            "odds": [
+              "29.1"
+            ]
+          },
+          {
+            "horse_num": "3",
+            "horse_name": "キーンセンス",
+            "odds": [
+              "21.1"
+            ]
+          },
+          {
+            "horse_num": "4",
+            "horse_name": "アルカディアカフェ",
+            "odds": [
+              "1.7"
+            ]
+          },
+          {
+            "horse_num": "5",
+            "horse_name": "ベルブリエ",
+            "odds": [
+              "9.8"
+            ]
+          },
+          {
+            "horse_num": "6",
+            "horse_name": "オコタンペ",
+            "odds": [
+              "75.6"
+            ]
+          },
+          {
+            "horse_num": "7",
+            "horse_name": "モズタチアガレ",
+            "odds": [
+              "30.2"
+            ]
+          },
+          {
+            "horse_num": "8",
+            "horse_name": "ジェイエルキャリア",
+            "odds": [
+              "13.8"
+            ]
+          },
+          {
+            "horse_num": "9",
+            "horse_name": "イサギ",
+            "odds": [
+              "36.2"
+            ]
+          }
+        ]
+      },
+      "fukusho": {
+        "times": [],
+        "horses": []
+      },
+      "wakuren": {
+        "times": [],
+        "combos": []
+      },
+      "umaren": {
+        "times": [],
+        "combos": []
+      },
+      "wide": {
+        "times": [],
+        "combos": []
+      },
+      "umatan": {
+        "times": [],
+        "combos": []
+      },
+      "sanrenpuku": {
+        "times": [],
+        "combos": []
+      },
+      "sanrentan": {
+        "times": [],
+        "combos": []
+      }
+    },
+    {
+      "race_id": 568,
+      "kaisai_name": "5回京都8日",
+      "kaisai_cname": "pw15orl00082026050820261129/E5",
+      "race_num": 10,
+      "race_name": "花園ステークス 3歳以上3勝クラス（混合）（特指）",
+      "post_time": "14時41分",
+      "tansho": {
+        "times": [
+          "2026-11-29T09:24:12"
+        ],
+        "horses": [
+          {
+            "horse_num": "1",
+            "horse_name": "ゴールドダイアー",
+            "odds": [
+              "25.1"
+            ]
+          },
+          {
+            "horse_num": "10",
+            "horse_name": "ロードヴォイジャー",
+            "odds": [
+              "5.7"
+            ]
+          },
+          {
+            "horse_num": "11",
+            "horse_name": "ハギノコラソン",
+            "odds": [
+              "8.8"
+            ]
+          },
+          {
+            "horse_num": "12",
+            "horse_name": "メイショウソウタ",
+            "odds": [
+              "15.9"
+            ]
+          },
+          {
+            "horse_num": "13",
+            "horse_name": "メイショウオーロラ",
+            "odds": [
+              "28.9"
+            ]
+          },
+          {
+            "horse_num": "2",
+            "horse_name": "ハリウッドブルース",
+            "odds": [
+              "19.3"
+            ]
+          },
+          {
+            "horse_num": "3",
+            "horse_name": "キングブルー",
+            "odds": [
+              "10.0"
+            ]
+          },
+          {
+            "horse_num": "4",
+            "horse_name": "マンオブザマッチ",
+            "odds": [
+              "21.8"
+            ]
+          },
+          {
+            "horse_num": "5",
+            "horse_name": "アークドール",
+            "odds": [
+              "24.7"
+            ]
+          },
+          {
+            "horse_num": "6",
+            "horse_name": "タガノエルー",
+            "odds": [
+              "3.4"
+            ]
+          },
+          {
+            "horse_num": "7",
+            "horse_name": "ゴッドエスパーダ",
+            "odds": [
+              "5.1"
+            ]
+          },
+          {
+            "horse_num": "8",
+            "horse_name": "スマートケープ",
+            "odds": [
+              "21.6"
+            ]
+          },
+          {
+            "horse_num": "9",
+            "horse_name": "ゲキザル",
+            "odds": [
+              "16.7"
+            ]
+          }
+        ]
+      },
+      "fukusho": {
+        "times": [],
+        "horses": []
+      },
+      "wakuren": {
+        "times": [],
+        "combos": []
+      },
+      "umaren": {
+        "times": [],
+        "combos": []
+      },
+      "wide": {
+        "times": [],
+        "combos": []
+      },
+      "umatan": {
+        "times": [],
+        "combos": []
+      },
+      "sanrenpuku": {
+        "times": [],
+        "combos": []
+      },
+      "sanrentan": {
+        "times": [],
+        "combos": []
+      }
+    },
+    {
+      "race_id": 557,
+      "kaisai_name": "5回東京8日",
+      "kaisai_cname": "pw15orl00052026050820261129/07",
+      "race_num": 11,
+      "race_name": "ウェルカムステークス 3歳以上3勝クラス（国際）（特指）",
+      "post_time": "15時01分",
+      "tansho": {
+        "times": [
+          "2026-11-29T09:24:12"
+        ],
+        "horses": [
+          {
+            "horse_num": "1",
+            "horse_name": "ローベルクランツ",
+            "odds": [
+              "7.8"
+            ]
+          },
+          {
+            "horse_num": "10",
+            "horse_name": "ユキワリザクラ",
+            "odds": [
+              "11.4"
+            ]
+          },
+          {
+            "horse_num": "11",
+            "horse_name": "ログラール",
+            "odds": [
+              "16.6"
+            ]
+          },
+          {
+            "horse_num": "12",
+            "horse_name": "ピンキープロミス",
+            "odds": [
+              "65.9"
+            ]
+          },
+          {
+            "horse_num": "13",
+            "horse_name": "アスクコモンタレヴ",
+            "odds": [
+              "5.2"
+            ]
+          },
+          {
+            "horse_num": "2",
+            "horse_name": "スパークリシャール",
+            "odds": [
+              "43.9"
+            ]
+          },
+          {
+            "horse_num": "3",
+            "horse_name": "スピンザブラッド",
+            "odds": [
+              "42.9"
+            ]
+          },
+          {
+            "horse_num": "4",
+            "horse_name": "カリーニョ",
+            "odds": [
+              "19.1"
+            ]
+          },
+          {
+            "horse_num": "5",
+            "horse_name": "オストラヴァ",
+            "odds": [
+              "9.0"
+            ]
+          },
+          {
+            "horse_num": "6",
+            "horse_name": "ゴーラッキー",
+            "odds": [
+              "2.7"
+            ]
+          },
+          {
+            "horse_num": "7",
+            "horse_name": "マイネルブリックス",
+            "odds": [
+              "71.3"
+            ]
+          },
+          {
+            "horse_num": "8",
+            "horse_name": "マイネルフーガ",
+            "odds": [
+              "29.2"
+            ]
+          },
+          {
+            "horse_num": "9",
+            "horse_name": "カニキュル",
+            "odds": [
+              "6.3"
+            ]
+          }
+        ]
+      },
+      "fukusho": {
+        "times": [],
+        "horses": []
+      },
+      "wakuren": {
+        "times": [],
+        "combos": []
+      },
+      "umaren": {
+        "times": [],
+        "combos": []
+      },
+      "wide": {
+        "times": [],
+        "combos": []
+      },
+      "umatan": {
+        "times": [],
+        "combos": []
+      },
+      "sanrenpuku": {
+        "times": [],
+        "combos": []
+      },
+      "sanrentan": {
+        "times": [],
+        "combos": []
+      }
+    },
+    {
+      "race_id": 569,
+      "kaisai_name": "5回京都8日",
+      "kaisai_cname": "pw15orl00082026050820261129/E5",
+      "race_num": 11,
+      "race_name": "オータムリーフS 3歳以上オープン（国際）（特指）",
+      "post_time": "15時15分",
+      "tansho": {
+        "times": [
+          "2026-11-29T09:24:12"
+        ],
+        "horses": [
+          {
+            "horse_num": "1",
+            "horse_name": "エコロアゼル",
+            "odds": [
+              "10.6"
+            ]
+          },
+          {
+            "horse_num": "10",
+            "horse_name": "ルークススペイ",
+            "odds": [
+              "4.8"
+            ]
+          },
+          {
+            "horse_num": "11",
+            "horse_name": "ニシキギミッチー",
+            "odds": [
+              "5.0"
+            ]
+          },
+          {
+            "horse_num": "12",
+            "horse_name": "スリーピース",
+            "odds": [
+              "30.7"
+            ]
+          },
+          {
+            "horse_num": "2",
+            "horse_name": "ヒルノドゴール",
+            "odds": [
+              "11.4"
+            ]
+          },
+          {
+            "horse_num": "3",
+            "horse_name": "ノーブルロジャー",
+            "odds": [
+              "6.4"
+            ]
+          },
+          {
+            "horse_num": "4",
+            "horse_name": "ハワイアンタイム",
+            "odds": [
+              "7.8"
+            ]
+          },
+          {
+            "horse_num": "5",
+            "horse_name": "メイクアリープ",
+            "odds": [
+              "23.5"
+            ]
+          },
+          {
+            "horse_num": "6",
+            "horse_name": "スリールミニョン",
+            "odds": [
+              "10.6"
+            ]
+          },
+          {
+            "horse_num": "7",
+            "horse_name": "アスクアイルビゼア",
+            "odds": [
+              "8.0"
+            ]
+          },
+          {
+            "horse_num": "8",
+            "horse_name": "レアンダー",
+            "odds": [
+              "42.4"
+            ]
+          },
+          {
+            "horse_num": "9",
+            "horse_name": "シゲルショウグン",
+            "odds": [
+              "15.7"
+            ]
+          }
+        ]
+      },
+      "fukusho": {
+        "times": [],
+        "horses": []
+      },
+      "wakuren": {
+        "times": [],
+        "combos": []
+      },
+      "umaren": {
+        "times": [],
+        "combos": []
+      },
+      "wide": {
+        "times": [],
+        "combos": []
+      },
+      "umatan": {
+        "times": [],
+        "combos": []
+      },
+      "sanrenpuku": {
+        "times": [],
+        "combos": []
+      },
+      "sanrentan": {
+        "times": [],
+        "combos": []
+      }
+    },
+    {
+      "race_id": 558,
+      "kaisai_name": "5回東京8日",
+      "kaisai_cname": "pw15orl00052026050820261129/07",
+      "race_num": 12,
+      "race_name": "ジャパンカップ 3歳以上オープン（国際）（指定）",
+      "post_time": "15時40分",
+      "tansho": {
+        "times": [
+          "2026-11-29T09:24:12"
+        ],
+        "horses": [
+          {
+            "horse_num": "1",
+            "horse_name": "ヘデントール",
+            "odds": [
+              "33.6"
+            ]
+          },
+          {
+            "horse_num": "10",
+            "horse_name": "ミニーホーク",
+            "odds": [
+              "18.7"
+            ]
+          },
+          {
+            "horse_num": "11",
+            "horse_name": "ヴェルテンベルク",
+            "odds": [
+              "140.8"
+            ]
+          },
+          {
+            "horse_num": "12",
+            "horse_name": "テアオ",
+            "odds": [
+              "39.1"
+            ]
+          },
+          {
+            "horse_num": "13",
+            "horse_name": "アーバンシック",
+            "odds": [
+              "100.2"
+            ]
+          },
+          {
+            "horse_num": "14",
+            "horse_name": "タガノデュード",
+            "odds": [
+              "75.3"
+            ]
+          },
+          {
+            "horse_num": "15",
+            "horse_name": "エキサイトバイオ",
+            "odds": [
+              "191.7"
+            ]
+          },
+          {
+            "horse_num": "16",
+            "horse_name": "ダノンデサイル",
+            "odds": [
+              "4.9"
+            ]
+          },
+          {
+            "horse_num": "17",
+            "horse_name": "ゴリアット",
+            "odds": [
+              "68.1"
+            ]
+          },
+          {
+            "horse_num": "18",
+            "horse_name": "エシカルダイヤモン",
+            "odds": [
+              "107.4"
+            ]
+          },
+          {
+            "horse_num": "2",
+            "horse_name": "コスモキュランダ",
+            "odds": [
+              "108.7"
+            ]
+          },
+          {
+            "horse_num": "3",
+            "horse_name": "メイショウタバル",
+            "odds": [
+              "8.9"
+            ]
+          },
+          {
+            "horse_num": "4",
+            "horse_name": "クロワデュノール",
+            "odds": [
+              "6.0"
+            ]
+          },
+          {
+            "horse_num": "5",
+            "horse_name": "シェイクユアハート",
+            "odds": [
+              "54.6"
+            ]
+          },
+          {
+            "horse_num": "6",
+            "horse_name": "マスカレードボール",
+            "odds": [
+              "6.0"
+            ]
+          },
+          {
+            "horse_num": "7",
+            "horse_name": "ファイアンクランツ",
+            "odds": [
+              "101.2"
+            ]
+          },
+          {
+            "horse_num": "8",
+            "horse_name": "オンブズマン",
+            "odds": [
+              "4.8"
+            ]
+          },
+          {
+            "horse_num": "9",
+            "horse_name": "カランダガン",
+            "odds": [
+              "5.1"
+            ]
+          }
+        ]
+      },
+      "fukusho": {
+        "times": [],
+        "horses": []
+      },
+      "wakuren": {
+        "times": [],
+        "combos": []
+      },
+      "umaren": {
+        "times": [],
+        "combos": []
+      },
+      "wide": {
+        "times": [],
+        "combos": []
+      },
+      "umatan": {
+        "times": [],
+        "combos": []
+      },
+      "sanrenpuku": {
+        "times": [],
+        "combos": []
+      },
+      "sanrentan": {
+        "times": [],
+        "combos": []
+      }
+    },
+    {
+      "race_id": 570,
+      "kaisai_name": "5回京都8日",
+      "kaisai_cname": "pw15orl00082026050820261129/E5",
+      "race_num": 12,
+      "race_name": "京阪杯 3歳以上オープン（国際）（特指）",
+      "post_time": "16時15分",
+      "tansho": {
+        "times": [
+          "2026-11-29T09:24:12"
+        ],
+        "horses": [
+          {
+            "horse_num": "1",
+            "horse_name": "ジェニファー",
+            "odds": [
+              "15.7"
+            ]
+          },
+          {
+            "horse_num": "10",
+            "horse_name": "ルシード",
+            "odds": [
+              "23.1"
+            ]
+          },
+          {
+            "horse_num": "11",
+            "horse_name": "インビンシブルパパ",
+            "odds": [
+              "12.2"
+            ]
+          },
+          {
+            "horse_num": "12",
+            "horse_name": "デアヴェローチェ",
+            "odds": [
+              "13.1"
+            ]
+          },
+          {
+            "horse_num": "13",
+            "horse_name": "ヨシノイースター",
+            "odds": [
+              "27.3"
+            ]
+          },
+          {
+            "horse_num": "14",
+            "horse_name": "クラスペディア",
+            "odds": [
+              "14.8"
+            ]
+          },
+          {
+            "horse_num": "15",
+            "horse_name": "フォーゲル",
+            "odds": [
+              "21.2"
+            ]
+          },
+          {
+            "horse_num": "16",
+            "horse_name": "ビッグシーザー",
+            "odds": [
+              "取消"
+            ]
+          },
+          {
+            "horse_num": "17",
+            "horse_name": "ナムラクララ",
+            "odds": [
+              "21.1"
+            ]
+          },
+          {
+            "horse_num": "18",
+            "horse_name": "エーティーマクフィ",
+            "odds": [
+              "8.5"
+            ]
+          },
+          {
+            "horse_num": "2",
+            "horse_name": "モズナナスター",
+            "odds": [
+              "32.3"
+            ]
+          },
+          {
+            "horse_num": "3",
+            "horse_name": "ヤブサメ",
+            "odds": [
+              "11.5"
+            ]
+          },
+          {
+            "horse_num": "4",
+            "horse_name": "オタルエバー",
+            "odds": [
+              "76.3"
+            ]
+          },
+          {
+            "horse_num": "5",
+            "horse_name": "レイピア",
+            "odds": [
+              "6.0"
+            ]
+          },
+          {
+            "horse_num": "6",
+            "horse_name": "インブロリオ",
+            "odds": [
+              "11.3"
+            ]
+          },
+          {
+            "horse_num": "7",
+            "horse_name": "リリージョワ",
+            "odds": [
+              "3.9"
+            ]
+          },
+          {
+            "horse_num": "8",
+            "horse_name": "ゾンニッヒ",
+            "odds": [
+              "67.2"
+            ]
+          },
+          {
+            "horse_num": "9",
+            "horse_name": "メイショウソラフネ",
+            "odds": [
+              "61.3"
+            ]
+          }
+        ]
+      },
+      "fukusho": {
+        "times": [],
+        "horses": []
+      },
+      "wakuren": {
+        "times": [],
+        "combos": []
+      },
+      "umaren": {
+        "times": [],
+        "combos": []
+      },
+      "wide": {
+        "times": [],
+        "combos": []
+      },
+      "umatan": {
+        "times": [],
+        "combos": []
+      },
+      "sanrenpuku": {
+        "times": [],
+        "combos": []
+      },
+      "sanrentan": {
+        "times": [],
+        "combos": []
+      }
+    }
+  ]
+}
